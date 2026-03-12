@@ -70,7 +70,7 @@ pytest-rerunfailures==10.0
 coverage[toml]>=5.5
 
 # extra=dev
-black==21.6b0
+black==26.3.1
 coveralls==3.1.0
 Cython
 flake8>=3.6.0
