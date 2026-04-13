@@ -63,7 +63,7 @@ xmltodict>=0.11.0
 
 # extra=test
 # these requirements are used for testing, also during docker build
-pytest==6.2.4
+pytest==9.0.3
 pytest-httpserver>=1.0.1
 pytest-rerunfailures==10.0
 # coverage version should be synced with bin/Dockerfile.base
